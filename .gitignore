@@ -20,7 +20,7 @@ imgui.ini
 __MACOSX/
 Thumbs.db
 
-# Large media / archives (demos live on YouTube — see the READMEs)
+# Large media / archives (demos live on YouTube, see the READMEs)
 *.mp4
 *.mov
 *.zip
