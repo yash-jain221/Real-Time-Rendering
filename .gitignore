@@ -1,0 +1,26 @@
+# Build output
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.log
+# NOTE: compiler .obj files live in x64/ (ignored above); Wavefront .obj models are kept.
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+imgui.ini
+
+# OS
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Large media / archives (demos live on YouTube — see the READMEs)
+*.mp4
+*.mov
+*.zip
